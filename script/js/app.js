@@ -16,7 +16,7 @@ const BSC_RPC_URLS = [
   "https://bsc-dataseed3.binance.org/",
   "https://bsc-dataseed4.binance.org/",
   "https://rpc.ankr.com/bsc",
-  "https://rpc.ankr.com/bsc/4a9f3fa75a1f44a547b0dc535f223faa0c49d8dda227309ee475846249382788"
+  "https://rpc.ankr.com/bsc/7e02ea132691b187c2942d47c81c6594cf4bfa69e247b1c1f76a5ee76b9ac35c"
 ];
 
 const BSC_CHAIN_PARAMS = {
